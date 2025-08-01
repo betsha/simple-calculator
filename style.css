@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #e8f0fe;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 2rem;
+  margin: 0;
+  transition: background 0.3s;
+}
+
+.calculator {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  width: 320px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+#display {
+  width: 100%;
+  font-size: 1.5rem;
+  padding: 10px;
+  text-align: right;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 15px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  background: #4285f4;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #3367d6;
+}
+
+#history {
+  margin-top: 20px;
+  max-height: 150px;
+  overflow-y: auto;
+  background: #f1f1f1;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+#history-content p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
+
+.dark-mode {
+  background: #121212;
+  color: white;
+}
+
+.dark-mode .calculator {
+  background: #1e1e1e;
+}
+
+.dark-mode button {
+  background: #333;
+  color: white;
+}
+
+.dark-mode button:hover {
+  background: #444;
+}
